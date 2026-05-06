@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.julirai90-glitch/zefix-mcp",
+  "description": "MCP server for the Swiss commercial register (Zefix). Search companies, get UID details, query SHAB/SOGC publications. Uses the free public API from the Swiss Federal Office of Justice — no credentials required.",
+  "repository": {
+    "url": "https://github.com/julirai90-glitch/zefix-mcp",
+    "source": "github"
+  },
+  "version_detail": {
+    "version": "1.0.0"
+  },
+  "packages": [
+    {
+      "registry_name": "pypi",
+      "name": "mcp-server-zefix",
+      "version": "1.0.0",
+      "environment_variables": [
+        {
+          "name": "ZEFIX_USERNAME",
+          "description": "Optional Zefix account username for authenticated requests (higher rate limits)",
+          "required": false
+        },
+        {
+          "name": "ZEFIX_PASSWORD",
+          "description": "Optional Zefix account password for authenticated requests",
+          "required": false
+        }
+      ]
+    }
+  ]
+}
